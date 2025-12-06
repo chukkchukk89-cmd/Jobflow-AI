@@ -1,0 +1,5 @@
+{
+  "name": "JobFlow AI",
+  "description": "A fully automated job-hunt engine that searches relevant listings, customizes application materials, and tracks your progress using Gemini AI.",
+  "requestFramePermissions": []
+}
